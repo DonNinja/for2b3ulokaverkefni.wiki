@@ -1,6 +1,6 @@
 04.04.2017----
 
-byrjuðum á því að snippa út allar myndir og bjuggum til gagna gruninn
+byrjuðum á því að snippa út allar myndir og bjuggum til gagnagruninn
 
 06.04.2017----
 
